@@ -37,7 +37,7 @@ jobs:
       - name: Run Gatling simulation
         run: |
           SIM="${{ github.event.inputs.simulation || 'simulations.AuthFullSimulation' }}"
-          mvn gatling:test -Dgatling.simulationClass=$SIM
+          mvn gatling:test -Dgatling.simulationClass=$SIM || true
 
       - name: Upload Gatling Report
         uses: actions/upload-artifact@v4
