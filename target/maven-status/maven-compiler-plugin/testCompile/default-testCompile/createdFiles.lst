@@ -1,0 +1,4 @@
+simulations\StressSimulation.class
+simulations\AuthFullSimulation.class
+simulations\SpikeSimulation.class
+scenarios\AuthScenarios.class

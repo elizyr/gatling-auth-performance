@@ -1,0 +1,415 @@
+{
+  "type": "GROUP",
+"name": "All Requests",
+"path": "",
+"pathFormatted": "group_missing-name--1146707516",
+"stats": {
+    "name": "All Requests",
+    "numberOfRequests": {
+        "total": 3345,
+        "ok": 0,
+        "ko": 3345
+    },
+    "minResponseTime": {
+        "total": 201,
+        "ok": 0,
+        "ko": 201
+    },
+    "maxResponseTime": {
+        "total": 2885,
+        "ok": 0,
+        "ko": 2885
+    },
+    "meanResponseTime": {
+        "total": 310,
+        "ok": 0,
+        "ko": 310
+    },
+    "standardDeviation": {
+        "total": 241,
+        "ok": 0,
+        "ko": 241
+    },
+    "percentiles1": {
+        "total": 240,
+        "ok": 0,
+        "ko": 240
+    },
+    "percentiles2": {
+        "total": 253,
+        "ok": 0,
+        "ko": 253
+    },
+    "percentiles3": {
+        "total": 887,
+        "ok": 0,
+        "ko": 887
+    },
+    "percentiles4": {
+        "total": 1258,
+        "ok": 0,
+        "ko": 1258
+    },
+    "group1": {
+    "name": "t < 800 ms",
+    "htmlName": "t < 800 ms",
+    "count": 0,
+    "percentage": 0
+},
+    "group2": {
+    "name": "800 ms <= t < 1200 ms",
+    "htmlName": "t >= 800 ms <br> t < 1200 ms",
+    "count": 0,
+    "percentage": 0
+},
+    "group3": {
+    "name": "t >= 1200 ms",
+    "htmlName": "t >= 1200 ms",
+    "count": 0,
+    "percentage": 0
+},
+    "group4": {
+    "name": "failed",
+    "htmlName": "failed",
+    "count": 3345,
+    "percentage": 100
+},
+    "meanNumberOfRequestsPerSecond": {
+        "total": 33.118811881188115,
+        "ok": 0,
+        "ko": 33.118811881188115
+    }
+},
+"contents": {
+"req_post--login---c--500262033": {
+        "type": "REQUEST",
+        "name": "POST /login - credenciais erradas",
+"path": "POST /login - credenciais erradas",
+"pathFormatted": "req_post--login---c--500262033",
+"stats": {
+    "name": "POST /login - credenciais erradas",
+    "numberOfRequests": {
+        "total": 20,
+        "ok": 0,
+        "ko": 20
+    },
+    "minResponseTime": {
+        "total": 226,
+        "ok": 0,
+        "ko": 226
+    },
+    "maxResponseTime": {
+        "total": 460,
+        "ok": 0,
+        "ko": 460
+    },
+    "meanResponseTime": {
+        "total": 271,
+        "ok": 0,
+        "ko": 271
+    },
+    "standardDeviation": {
+        "total": 71,
+        "ok": 0,
+        "ko": 71
+    },
+    "percentiles1": {
+        "total": 244,
+        "ok": 0,
+        "ko": 244
+    },
+    "percentiles2": {
+        "total": 251,
+        "ok": 0,
+        "ko": 251
+    },
+    "percentiles3": {
+        "total": 429,
+        "ok": 0,
+        "ko": 429
+    },
+    "percentiles4": {
+        "total": 454,
+        "ok": 0,
+        "ko": 454
+    },
+    "group1": {
+    "name": "t < 800 ms",
+    "htmlName": "t < 800 ms",
+    "count": 0,
+    "percentage": 0
+},
+    "group2": {
+    "name": "800 ms <= t < 1200 ms",
+    "htmlName": "t >= 800 ms <br> t < 1200 ms",
+    "count": 0,
+    "percentage": 0
+},
+    "group3": {
+    "name": "t >= 1200 ms",
+    "htmlName": "t >= 1200 ms",
+    "count": 0,
+    "percentage": 0
+},
+    "group4": {
+    "name": "failed",
+    "htmlName": "failed",
+    "count": 20,
+    "percentage": 100
+},
+    "meanNumberOfRequestsPerSecond": {
+        "total": 0.19801980198019803,
+        "ok": 0,
+        "ko": 0.19801980198019803
+    }
+}
+    },"req_post--login-89495578": {
+        "type": "REQUEST",
+        "name": "POST /login",
+"path": "POST /login",
+"pathFormatted": "req_post--login-89495578",
+"stats": {
+    "name": "POST /login",
+    "numberOfRequests": {
+        "total": 3305,
+        "ok": 0,
+        "ko": 3305
+    },
+    "minResponseTime": {
+        "total": 217,
+        "ok": 0,
+        "ko": 217
+    },
+    "maxResponseTime": {
+        "total": 2885,
+        "ok": 0,
+        "ko": 2885
+    },
+    "meanResponseTime": {
+        "total": 311,
+        "ok": 0,
+        "ko": 311
+    },
+    "standardDeviation": {
+        "total": 243,
+        "ok": 0,
+        "ko": 243
+    },
+    "percentiles1": {
+        "total": 240,
+        "ok": 0,
+        "ko": 240
+    },
+    "percentiles2": {
+        "total": 253,
+        "ok": 0,
+        "ko": 253
+    },
+    "percentiles3": {
+        "total": 905,
+        "ok": 0,
+        "ko": 905
+    },
+    "percentiles4": {
+        "total": 1258,
+        "ok": 0,
+        "ko": 1258
+    },
+    "group1": {
+    "name": "t < 800 ms",
+    "htmlName": "t < 800 ms",
+    "count": 0,
+    "percentage": 0
+},
+    "group2": {
+    "name": "800 ms <= t < 1200 ms",
+    "htmlName": "t >= 800 ms <br> t < 1200 ms",
+    "count": 0,
+    "percentage": 0
+},
+    "group3": {
+    "name": "t >= 1200 ms",
+    "htmlName": "t >= 1200 ms",
+    "count": 0,
+    "percentage": 0
+},
+    "group4": {
+    "name": "failed",
+    "htmlName": "failed",
+    "count": 3305,
+    "percentage": 100
+},
+    "meanNumberOfRequestsPerSecond": {
+        "total": 32.722772277227726,
+        "ok": 0,
+        "ko": 32.722772277227726
+    }
+}
+    },"req_post--register-570162258": {
+        "type": "REQUEST",
+        "name": "POST /register",
+"path": "POST /register",
+"pathFormatted": "req_post--register-570162258",
+"stats": {
+    "name": "POST /register",
+    "numberOfRequests": {
+        "total": 10,
+        "ok": 0,
+        "ko": 10
+    },
+    "minResponseTime": {
+        "total": 234,
+        "ok": 0,
+        "ko": 234
+    },
+    "maxResponseTime": {
+        "total": 465,
+        "ok": 0,
+        "ko": 465
+    },
+    "meanResponseTime": {
+        "total": 301,
+        "ok": 0,
+        "ko": 301
+    },
+    "standardDeviation": {
+        "total": 95,
+        "ok": 0,
+        "ko": 95
+    },
+    "percentiles1": {
+        "total": 242,
+        "ok": 0,
+        "ko": 242
+    },
+    "percentiles2": {
+        "total": 380,
+        "ok": 0,
+        "ko": 380
+    },
+    "percentiles3": {
+        "total": 457,
+        "ok": 0,
+        "ko": 457
+    },
+    "percentiles4": {
+        "total": 463,
+        "ok": 0,
+        "ko": 463
+    },
+    "group1": {
+    "name": "t < 800 ms",
+    "htmlName": "t < 800 ms",
+    "count": 0,
+    "percentage": 0
+},
+    "group2": {
+    "name": "800 ms <= t < 1200 ms",
+    "htmlName": "t >= 800 ms <br> t < 1200 ms",
+    "count": 0,
+    "percentage": 0
+},
+    "group3": {
+    "name": "t >= 1200 ms",
+    "htmlName": "t >= 1200 ms",
+    "count": 0,
+    "percentage": 0
+},
+    "group4": {
+    "name": "failed",
+    "htmlName": "failed",
+    "count": 10,
+    "percentage": 100
+},
+    "meanNumberOfRequestsPerSecond": {
+        "total": 0.09900990099009901,
+        "ok": 0,
+        "ko": 0.09900990099009901
+    }
+}
+    },"req_post--login-apo-1586034014": {
+        "type": "REQUEST",
+        "name": "POST /login após registro",
+"path": "POST /login após registro",
+"pathFormatted": "req_post--login-apo-1586034014",
+"stats": {
+    "name": "POST /login após registro",
+    "numberOfRequests": {
+        "total": 10,
+        "ok": 0,
+        "ko": 10
+    },
+    "minResponseTime": {
+        "total": 201,
+        "ok": 0,
+        "ko": 201
+    },
+    "maxResponseTime": {
+        "total": 383,
+        "ok": 0,
+        "ko": 383
+    },
+    "meanResponseTime": {
+        "total": 223,
+        "ok": 0,
+        "ko": 223
+    },
+    "standardDeviation": {
+        "total": 53,
+        "ok": 0,
+        "ko": 53
+    },
+    "percentiles1": {
+        "total": 206,
+        "ok": 0,
+        "ko": 206
+    },
+    "percentiles2": {
+        "total": 208,
+        "ok": 0,
+        "ko": 208
+    },
+    "percentiles3": {
+        "total": 305,
+        "ok": 0,
+        "ko": 305
+    },
+    "percentiles4": {
+        "total": 367,
+        "ok": 0,
+        "ko": 367
+    },
+    "group1": {
+    "name": "t < 800 ms",
+    "htmlName": "t < 800 ms",
+    "count": 0,
+    "percentage": 0
+},
+    "group2": {
+    "name": "800 ms <= t < 1200 ms",
+    "htmlName": "t >= 800 ms <br> t < 1200 ms",
+    "count": 0,
+    "percentage": 0
+},
+    "group3": {
+    "name": "t >= 1200 ms",
+    "htmlName": "t >= 1200 ms",
+    "count": 0,
+    "percentage": 0
+},
+    "group4": {
+    "name": "failed",
+    "htmlName": "failed",
+    "count": 10,
+    "percentage": 100
+},
+    "meanNumberOfRequestsPerSecond": {
+        "total": 0.09900990099009901,
+        "ok": 0,
+        "ko": 0.09900990099009901
+    }
+}
+    }
+}
+
+}

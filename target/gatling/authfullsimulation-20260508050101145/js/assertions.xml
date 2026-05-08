@@ -1,0 +1,11 @@
+<testsuite name="simulations.AuthFullSimulation" tests="3" errors="0" failures="3" time="0">
+  <testcase name="Global: 95th percentile of response time is less than 800.0" status="false" time="0">
+  <failure type="Global: 95th percentile of response time is less than 800.0">Actual value: 887.0</failure>
+</testcase>
+<testcase name="Global: percentage of failed events is less than 5.0" status="false" time="0">
+  <failure type="Global: percentage of failed events is less than 5.0">Actual value: 100.0</failure>
+</testcase>
+<testcase name="Global: percentage of successful events is greater than 95.0" status="false" time="0">
+  <failure type="Global: percentage of successful events is greater than 95.0">Actual value: 0.0</failure>
+</testcase>
+</testsuite>
