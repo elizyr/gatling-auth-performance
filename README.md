@@ -1,5 +1,6 @@
-# gatling-auth-performance
+![Gatling Report](report.png)
 
+# gatling-auth-performance
 Testes de performance no fluxo de **login e autenticação** usando **Gatling + Java**.
 
 ## Tecnologias
